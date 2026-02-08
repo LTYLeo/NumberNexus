@@ -1,0 +1,36 @@
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+*.cmake
+Makefile
+CMakeCache.txt
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Executables
+basic_example
+test_basic
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documentation
+docs/_build/
+
+# Temporary files
+*.tmp
+*.temp
